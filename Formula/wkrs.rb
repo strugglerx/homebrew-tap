@@ -1,31 +1,33 @@
 # Homebrew Formula for wkhtmltopdf-rust (`wkrs`)
 #
-# Install:
-#   brew install strugglerx/tap/wkrs
+# Note: After the GitHub Release for v0.7.6 finishes publishing, populate each
+# `sha256` line below from the published `SHA256SUMS.txt` asset (or grab the
+# pre-populated `wkrs.rb` asset attached directly to the GitHub Release):
+#   https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v0.7.6/SHA256SUMS.txt
 
 class Wkrs < Formula
   desc "Pure-Rust HTML/CSS to vector PDF & PNG/JPEG rendering engine (zero headless browser)"
   homepage "https://github.com/strugglerx/wkhtmltopdf-rust"
-  version "0.7.5"
+  version "0.7.6"
   license :cannot_represent # MIT + NO CLAUDE License (LicenseRef-MITNC-1.0)
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v#{version}/wkrs-v#{version}-macos-arm64.tar.gz"
-      sha256 "1771beb8e2c562d567507a1aa12dd5ce2edf8c7bdf60d54d2c93e04aa0183e69"
+      sha256 "d6f59dc1e052a600f83d7bd6f4375ef767429a4882e80fdd15f2de9aee00d477"
     else
       url "https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v#{version}/wkrs-v#{version}-macos-amd64.tar.gz"
-      sha256 "acdf0c45536ab90f648c4a4d5cc79c201cbdc0d7e15469e7c381906baf823072"
+      sha256 "c01cf2c1962b0b25b347a58ddf2c60862db3e7a01c372114825296f1cd226d3b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v#{version}/wkrs-v#{version}-linux-arm64.tar.gz"
-      sha256 "3cc06dde6d3c36052bad350a679da67194ef1e6cdf84988aafbd19f908e57cf6"
+      sha256 "499ca2d72b65bf246ffe014f3df54e9a29d38cd5cc7808f114ece14efb25b46e"
     else
       url "https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v#{version}/wkrs-v#{version}-linux-amd64.tar.gz"
-      sha256 "d996b99a18001bb47a798afce92dff17d14909b13cb7e30d864ff852190195e7"
+      sha256 "b22580d96b29fe11748049bb6a276c1a94afbb0dd03a1d88d076641356241c9c"
     end
   end
 
