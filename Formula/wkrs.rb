@@ -1,33 +1,33 @@
 # Homebrew Formula for wkhtmltopdf-rust (`wkrs`)
 #
-# Note: After the GitHub Release for v0.7.6 finishes publishing, populate each
+# Note: After the GitHub Release for v0.7.7 finishes publishing, populate each
 # `sha256` line below from the published `SHA256SUMS.txt` asset (or grab the
 # pre-populated `wkrs.rb` asset attached directly to the GitHub Release):
-#   https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v0.7.6/SHA256SUMS.txt
+#   https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v0.7.7/SHA256SUMS.txt
 
 class Wkrs < Formula
   desc "Pure-Rust HTML/CSS to vector PDF & PNG/JPEG rendering engine (zero headless browser)"
   homepage "https://github.com/strugglerx/wkhtmltopdf-rust"
-  version "0.7.6"
+  version "0.7.7"
   license :cannot_represent # MIT + NO CLAUDE License (LicenseRef-MITNC-1.0)
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v#{version}/wkrs-v#{version}-macos-arm64.tar.gz"
-      sha256 "d6f59dc1e052a600f83d7bd6f4375ef767429a4882e80fdd15f2de9aee00d477"
+      sha256 "335e522a2ee233ec0beab8141bb5e8a97b3455b5785d48d08f9f30a3b5c1544e"
     else
       url "https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v#{version}/wkrs-v#{version}-macos-amd64.tar.gz"
-      sha256 "c01cf2c1962b0b25b347a58ddf2c60862db3e7a01c372114825296f1cd226d3b"
+      sha256 "056b0e15e3584b9aa1b9f988033645b2797051a74face98b66bf1779d37ade45"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v#{version}/wkrs-v#{version}-linux-arm64.tar.gz"
-      sha256 "499ca2d72b65bf246ffe014f3df54e9a29d38cd5cc7808f114ece14efb25b46e"
+      sha256 "55bc7df2a15eed95cdf44776c4508849b3c7b132645a1a44697aa8044449da0a"
     else
       url "https://github.com/strugglerx/wkhtmltopdf-rust/releases/download/v#{version}/wkrs-v#{version}-linux-amd64.tar.gz"
-      sha256 "b22580d96b29fe11748049bb6a276c1a94afbb0dd03a1d88d076641356241c9c"
+      sha256 "17f314d6a4c0631563fcf86c13a98c2ab9fd66f4f0497e4262dbfbadddf9e45d"
     end
   end
 
